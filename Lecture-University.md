@@ -14,4 +14,5 @@
 <br>
 
 ## CVX101 (Stanford Univ)
+* Convex Optimization
 * [Official](https://lagunita.stanford.edu/courses/Engineering/CVX101/Winter2014/info)
