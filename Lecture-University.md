@@ -7,6 +7,13 @@
 
 <br>
 
+## Andrew Ng (Coursera / Stanford Univ)
+* [Official](https://www.coursera.org/learn/machine-learning)
+* [Youtube](https://www.youtube.com/playlist?list=PLBAGcD3siRDguyYYzhVwZ3tLvOyyG5k6K)
+
+
+<br>
+
 ## Machine Learning (KAIST)
 * [Official](http://aai.kaist.ac.kr/xe2/page_GBex27)
 * [Youtube - ML](https://www.youtube.com/channel/UC9caTTXVw19PtY07es58NDg)
