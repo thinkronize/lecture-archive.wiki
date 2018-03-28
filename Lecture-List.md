@@ -24,6 +24,8 @@
 * Reinforcement Learning
 * [Youtube](https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ)
 
+<br>
+
 ## 김성훈 (홍콩과기대)
 * 모두를 위한 머신러닝
 * [Official](http://hunkim.github.io/ml/)
