@@ -1,4 +1,6 @@
 
+<br>
+
 ## CS231n (Stanford Univ)
 * Convolutional Neural Networks for Visual Recognition
 * [Official](http://cs231n.stanford.edu/)
@@ -18,11 +20,14 @@
 
 <br>
 
+## David Silver (Deepmind)
+* Reinforcement Learning
+* [Youtube](https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ)
+
 ## 김성훈 (홍콩과기대)
 * 모두를 위한 머신러닝
 * [Official](http://hunkim.github.io/ml/)
 * [Youtube](https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm)
-
 
 <br>
 
