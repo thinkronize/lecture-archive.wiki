@@ -1,6 +1,6 @@
 
 ## Lecture
-> [University](https://github.com/thinkronize/lecture-archive/wiki/Lecture-University)
+> [university](https://github.com/thinkronize/lecture-archive/wiki/Lecture-University)
 
 ## Video
 
