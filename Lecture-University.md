@@ -11,6 +11,18 @@
 * [Official](https://www.coursera.org/learn/machine-learning)
 * [Youtube](https://www.youtube.com/playlist?list=PLBAGcD3siRDguyYYzhVwZ3tLvOyyG5k6K)
 
+<br>
+
+## Geoffrey Hinton (Coursera / University of Toronto)
+* [Official](https://www.coursera.org/learn/neural-networks)
+
+<br>
+
+## 김성훈 (홍콩과기대)
+* 모두를 위한 머신러닝
+* [Official](http://hunkim.github.io/ml/)
+* [Youtube](https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm)
+
 
 <br>
 
