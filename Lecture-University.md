@@ -5,13 +5,13 @@
 * [Youtube - Spring 2017](https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
 * [Youtube - Winter 2016](https://www.youtube.com/playlist?list=PLkt2uSq6rBVctENoVBg1TpCC7OQi31AlC)
 
-***
+<br>
 
 ## Machine Learning (KAIST)
 * [Official](http://aai.kaist.ac.kr/xe2/page_GBex27)
 * [Youtube - ML](https://www.youtube.com/channel/UC9caTTXVw19PtY07es58NDg)
 
-*** 
+<br>
 
 ## CVX101 (Stanford Univ)
 * [Official](https://lagunita.stanford.edu/courses/Engineering/CVX101/Winter2014/info)
