@@ -7,6 +7,6 @@
 
 ***
 
-## Machine Learning (Kaist)
+## Machine Learning (KAIST)
 * [Official](http://aai.kaist.ac.kr/xe2/page_GBex27)
 * [Youtube - ML](https://www.youtube.com/channel/UC9caTTXVw19PtY07es58NDg)
