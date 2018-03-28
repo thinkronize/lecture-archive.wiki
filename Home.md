@@ -1,6 +1,6 @@
 
 ## Lecture
-* [list](https://github.com/thinkronize/lecture-archive/wiki/Lecture-Univ)
+* [강의](https://github.com/thinkronize/lecture-archive/wiki/Lecture-University)
 
 ## Video
 
