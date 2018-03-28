@@ -27,9 +27,9 @@
 <br>
 
 ## 김성훈 (홍콩과기대)
-* 모두를 위한 머신러닝
 * [Official](http://hunkim.github.io/ml/)
-* [Youtube](https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm)
+* [Youtube - 모두를 위한 머신러닝](https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm)
+* [Youtube - 모두를 위한 RL 강좌](https://www.youtube.com/watch?v=dZ4vw6v3LcA&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG)
 
 <br>
 
