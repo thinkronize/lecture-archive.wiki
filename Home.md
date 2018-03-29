@@ -8,7 +8,11 @@
 - [Kor](https://github.com/thinkronize/lecture-archive/wiki/book-list-kor)
 
 ## Paper
-- [LIST](https://github.com/thinkronize/lecture-archive/wiki/paper-list)
+- [CNN](https://github.com/thinkronize/lecture-archive/wiki/paper-list-cnn)
+- [RNN](https://github.com/thinkronize/lecture-archive/wiki/paper-list-rnn)
+- [GAN](https://github.com/thinkronize/lecture-archive/wiki/paper-list-gan)
+- [RL](https://github.com/thinkronize/lecture-archive/wiki/paper-list-rl)
+- [ML](https://github.com/thinkronize/lecture-archive/wiki/paper-list-ml)
 
 ## Code
 - [Git](https://github.com/thinkronize/lecture-archive/wiki/code-list)
