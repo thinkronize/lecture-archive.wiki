@@ -1,5 +1,5 @@
 
-![](https://images-na.ssl-images-amazon.com/images/I/61FKyOeM7KL._SX368_BO1,204,203,200_.jpg |width=100)
+![](https://images-na.ssl-images-amazon.com/images/I/61FKyOeM7KL._SX368_BO1,204,203,200_.jpg){:height="50%"}
 ### [Pattern Recognition and Machine Learning](https://www.amazon.com/Pattern-Recognition-Learning-Information-Statistics/dp/0387310738)
 - Information Science and Statistics
 - Bishop
