@@ -27,3 +27,14 @@
 
 ### [Machine Learning: A Bayesian and Optimization Perspective](https://www.amazon.com/gp/product/0128015225)
 - ergios Theodoridis
+
+
+***
+
+<br>
+<img src="https://images-na.ssl-images-amazon.com/images/I/51-7xL6UtpL._SX387_BO1,204,203,200_.jpg" width="260" />
+
+### [Reinforcement Learning: An Introduction](https://www.amazon.com/Reinforcement-Learning-Introduction-Adaptive-Computation/dp/0262193981)
+- (Adaptive Computation and Machine Learning) 
+- Richard S. Sutton,‎ Andrew G. Barto 
+- [official 2nd](http://incompleteideas.net/book/the-book-2nd.html)
