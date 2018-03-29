@@ -12,10 +12,10 @@
 
 ***
 
-
+<br>
 <img src="https://images-na.ssl-images-amazon.com/images/I/61fim5QqaqL._SX373_BO1,204,203,200_.jpg" width="260" />
 
-### [Deep Learning]
+### [Deep Learning](https://www.amazon.com/Deep-Learning-Adaptive-Computation-Machine/dp/0262035618)
 - (Adaptive Computation and Machine Learning series)
 - Ian Goodfellow, Yoshua Bengio, Aaron Couville
 - 0262035618
