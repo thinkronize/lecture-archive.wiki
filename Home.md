@@ -8,7 +8,7 @@
 - [Kor](https://github.com/thinkronize/lecture-archive/wiki/book-list-kor)
 
 ## Paper
-- [LIST]()
+- [LIST](https://github.com/thinkronize/lecture-archive/wiki/paper-list)
 
 ## Code
 - [Git](https://github.com/thinkronize/lecture-archive/wiki/code-list)
