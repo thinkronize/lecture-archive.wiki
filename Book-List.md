@@ -1,6 +1,5 @@
 <br/>
 
-***
 
 <img src="https://images-na.ssl-images-amazon.com/images/I/61FKyOeM7KL._SX368_BO1,204,203,200_.jpg" width="260" />
 
