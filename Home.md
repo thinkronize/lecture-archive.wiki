@@ -10,6 +10,7 @@
 - [LIST]()
 
 ## Code
+- [Git](https://github.com/thinkronize/lecture-archive/wiki/code-list)
 
 ## Tutorial
 - [LIST](https://github.com/thinkronize/lecture-archive/wiki/tutorial-list)
