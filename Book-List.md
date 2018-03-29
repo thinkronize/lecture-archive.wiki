@@ -22,6 +22,7 @@
 
 ***
 
+<br>
 <img src="https://images-na.ssl-images-amazon.com/images/I/51VQTbzJI1L._SX399_BO1,204,203,200_.jpg" width="260" />
 
 ### [Machine Learning: A Bayesian and Optimization Perspective](https://www.amazon.com/gp/product/0128015225)
