@@ -4,7 +4,7 @@
 - [LIST](https://github.com/thinkronize/lecture-archive/wiki/lecture-list)
 
 ## Book
-- [LIST](https://github.com/thinkronize/lecture-archive/wiki/book-list)
+- [Classic](https://github.com/thinkronize/lecture-archive/wiki/book-list)
 
 ## Paper
 - [LIST]()
