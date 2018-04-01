@@ -33,7 +33,7 @@
 
 <br>
 
-## Machine Learning In Korean (KAIST)
+## 문일철 Machine Learning In Korean (KAIST)
 * [Official](http://aai.kaist.ac.kr/xe2/page_GBex27)
 * [Youtube - ML](https://www.youtube.com/channel/UC9caTTXVw19PtY07es58NDg)
 * [Youtube - Variational Inference](https://www.youtube.com/watch?v=4w1lidx6mV4&list=PLbhbGI_ppZIRPeAjprW9u9A46IJlGFdLn)
